@@ -1,0 +1,26 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "AI Workflow Governance",
+      "description": "Govern AI workflows with practical policy, guardrails, safety maps, and review gates.",
+      "skills": [
+        "ai-governance-policy",
+        "ai-guardrails-design",
+        "ai-workflow-safety-map",
+        "vibe-check"
+      ]
+    },
+    {
+      "title": "AI Security and Agent Boundaries",
+      "description": "Review prompt injection, MCP servers, shadow AI, and tool access before unsafe automation.",
+      "skills": [
+        "prompt-injection-defense",
+        "mcp-security-review",
+        "shadow-ai-detection",
+        "agent-tool-access-policy"
+      ]
+    }
+  ]
+}
