@@ -2,13 +2,13 @@
 
 A small, public, Superpowers-style Agent Skills repo for AI workflow governance, guardrails, and safer automation.
 
-Target public repo name:
+Public repo:
 
 ```text
-vibesec-advisory/skills
+https://github.com/vibesec-advisory/skills
 ```
 
-This local scaffold intentionally contains **8 skills only** for month one. Quality beats quantity.
+This month-one pack intentionally contains **8 skills only**. Quality beats quantity.
 
 ## Skills
 
@@ -23,9 +23,9 @@ This local scaffold intentionally contains **8 skills only** for month one. Qual
 | `ai-governance-policy` | Use when drafting or revising a practical organization AI usage policy, team playbook, or governance standard that needs clear allowed uses, blocked uses, data rules, approval gates, tool rules, and escalation paths. |
 | `vibe-check` | Use when a user needs a fast preflight review of an AI output, workflow, prompt, automation idea, agent action, policy draft, or tool proposal for safety, quality, bias, business risk, and obvious governance gaps before wider use. |
 
-## Install after publication
+## Install
 
-Do not run this as a public command until the GitHub repo exists and the audit gates pass:
+The repo is public and installable. Treat it as a draft skill pack until external audit providers return Pass or Low Risk:
 
 ```bash
 DISABLE_TELEMETRY=1 DO_NOT_TRACK=1 npx --yes skills add vibesec-advisory/skills --list
